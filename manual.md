@@ -20,13 +20,16 @@
 查看刚才新建模型的字段，通过修改和增加调整模型。
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/03.png)
 ### 预处理字段
+系统自带一些插件用来对原始字段转换处理。
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/04.png)
 ### 特征处理
+定义我们需要关心的指标。
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/05.png)
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/06.png)
+### Activation
 ![规则管理](https://github.com/wfh45678/radar/blob/master/resources/images/07.png)
 ### 构建模型
 点击构建模型，Mongodb将会为模型创建索引信息
 ![构建模型](https://github.com/wfh45678/radar/blob/master/resources/images/08.png)
 
-[测试模型](https://github.com/wfh45678/radar/wiki/test)
+模型建立好了，赶紧测试一下吧！  [测试模型](https://github.com/wfh45678/radar/wiki/test)

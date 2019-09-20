@@ -26,4 +26,3 @@
 ![规则管理](https://github.com/wfh45678/radar/blob/master/resources/images/07.png)
 ### 构建模型
 ![构建模型](https://github.com/wfh45678/radar/blob/master/resources/images/08.png)
-## 测试

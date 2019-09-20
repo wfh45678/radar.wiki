@@ -27,6 +27,8 @@
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/05.png)
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/06.png)
 ### Activation
+模型的输出点，组合若干条特征，综合计分
+![规则管理](https://github.com/wfh45678/radar/blob/master/resources/images/0701.png)
 ![规则管理](https://github.com/wfh45678/radar/blob/master/resources/images/07.png)
 ### 构建模型
 点击构建模型，Mongodb将会为模型创建索引信息

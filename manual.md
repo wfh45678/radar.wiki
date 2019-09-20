@@ -14,6 +14,7 @@
     source radar-init.sql
 ## 配置
 ### 新建模型
+初次熟悉系统的时候建议选择使用模板创建模型。
 ![主页](https://github.com/wfh45678/radar/blob/master/resources/images/02.png)
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/03.png)
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/04.png)

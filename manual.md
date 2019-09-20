@@ -16,7 +16,10 @@
 ### 新建模型
 初次熟悉系统的时候建议选择使用模板创建模型。
 ![主页](https://github.com/wfh45678/radar/blob/master/resources/images/02.png)
+### 字段管理
+查看刚才新建模型的字段，通过修改和增加调整模型。
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/03.png)
+### 预处理字段
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/04.png)
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/05.png)
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/06.png)

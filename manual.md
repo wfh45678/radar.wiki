@@ -13,13 +13,13 @@
     # 初始化数据库
     source radar-init.sql
 ## 配置
-![主页](https://github.com/wfh45678/radar/blob/master/resources/images/01.png)
+### 新建模型
 ![主页](https://github.com/wfh45678/radar/blob/master/resources/images/02.png)
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/03.png)
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/04.png)
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/05.png)
 ![字段管理](https://github.com/wfh45678/radar/blob/master/resources/images/06.png)
 ![规则管理](https://github.com/wfh45678/radar/blob/master/resources/images/07.png)
-构建模型
+### 构建模型
 ![构建模型](https://github.com/wfh45678/radar/blob/master/resources/images/08.png)
 ## 测试

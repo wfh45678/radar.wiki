@@ -28,3 +28,5 @@
 ### 构建模型
 点击构建模型，Mongodb将会为模型创建索引信息
 ![构建模型](https://github.com/wfh45678/radar/blob/master/resources/images/08.png)
+---
+[测试模型](https://github.com/wfh45678/radar/wiki/test)

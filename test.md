@@ -1,8 +1,12 @@
 ## 风控EngineAPI
-项目采用Swagger做API文档管理
+项目采用Swagger做API文档管理，进行测试前请确认模型已经进行过   **构建模型  模型激活**   
+URL: [engine api](http://localhost:9090/swagger-ui.html) http://localhost:9090/swagger-ui.html
 ![API DOC](https://github.com/wfh45678/radar/blob/master/resources/images/09.png)
  
-提交事件获取风险打分，通过POST + JSON 的方式提交数据，注意参数说明
+提交事件获取风险打分，通过POST + JSON 的方式提交数据，注意参数说明  
+modelGuid : model guid 可以通过管理控制台界面查看  
+reqId ： 请求流水号  
+jsonInfo： 事件具体json信息  
 ![事件提交](https://github.com/wfh45678/radar/blob/master/resources/images/10.png)
 
 数据样例： 
@@ -11,7 +15,7 @@
 ` 
  
 响应样例：
-`
+```
 {
     "success": true,
     "msg": "",
@@ -49,4 +53,4 @@
         "abstractions": 31
     }
 }
-`
+```

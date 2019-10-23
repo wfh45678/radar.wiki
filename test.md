@@ -21,8 +21,8 @@ jsonInfo： 事件具体json信息
     "msg": "",
     "code": "100",
     "data": {},
-    "abstractions": {
-        "tran_did_1_day_qty": 1,
+    "abstractions": { 
+        "tran_did_1_day_qty": 1, // 特征 指标的计算结果，方便大家调试和核对
         "tran_did_ip_1_day_qty": 0,
         "tran_uid_ip_1_day_qty": 1,
         "tran_uid_1_hour_amt": 500.0,
@@ -40,14 +40,14 @@ jsonInfo： 事件具体json信息
     "adaptations": null,
     "activations": {
         "transaction_exception": {
-            "risk": "pass",
-            "score": 0
+            "risk": "pass", // 风险级别：pass 通过， reject 拒绝， review 人工审核
+            "score": 0      //风险积分
         }
     },
     "hitsDetail": {
-        "transaction_exception": []
+        "transaction_exception": [] // 具体命中的规则项
     },
-    "respTimes": {
+    "respTimes": { // 各模块耗时情况
         "adaptations": 0,
         "activations": 0,
         "abstractions": 31
